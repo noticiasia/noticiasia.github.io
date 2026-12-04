@@ -1,3 +1,31 @@
+<article class="tarjeta-noticia bg-[#0f172a]/60 backdrop-blur-xl border border-white/10 hover:border-[#00E5FF]/50 transition-all duration-300 shadow-[0_8px_30px_rgb(0,0,0,0.3)] rounded-xl p-6 flex flex-col border-t-4 border-t-emerald-500 h-[380px] overflow-hidden relative" data-categoria="MERCADOS" data-impacto="5" data-url="https://www.lanacion.com.ar/economia/las-acciones-argentinas-rebotan-hasta-casi-9-en-wall-street-y-el-riesgo-pais-se-aleja-de-los-1000-nid04122026/">
+<div class="flex justify-between items-start mb-3 shrink-0 select-none">
+<div class="flex flex-col gap-2 max-w-[70%]">
+<div class="flex flex-wrap gap-2 text-[11px] font-bold tracking-wide">
+<span class="bg-emerald-900/40 text-emerald-400 border border-emerald-500/30 px-2 py-1 rounded-md whitespace-nowrap">MERCADOS</span>
+<span class="bg-[#1A1A1A]/80 text-gray-300 px-2 py-1 rounded-md border border-[#2A2A2A] whitespace-nowrap">🟢 POSITIVO</span>
+</div>
+<span class="text-xs md:text-sm text-[#00E5FF] font-black font-mono tracking-wide uppercase break-words">LA NACION, IPROFESIONAL, ÁMBITO</span>
+</div>
+<div class="flex flex-col items-end gap-2 shrink-0 z-10">
+<button class="btn-guardar text-xl opacity-50 hover:opacity-100 hover:scale-110 transition-all cursor-pointer" data-url="https://www.lanacion.com.ar/economia/las-acciones-argentinas-rebotan-hasta-casi-9-en-wall-street-y-el-riesgo-pais-se-aleja-de-los-1000-nid04122026/" title="Guardar noticia">🔖</button>
+<span class="tiempo-noticia text-gray-400 text-[10px] font-mono bg-[#1A1A1A]/80 border border-[#2A2A2A] px-2 py-1 rounded" data-timestamp="2026-12-04T19:12:59.623Z"></span>
+<span class="badge-leida hidden text-[9px] font-bold bg-rose-500/20 text-rose-400 border border-rose-500/30 px-1.5 py-0.5 rounded tracking-widest uppercase">LEÍDA</span>
+</div>
+</div>
+<a class="ln-link block mb-2 shrink-0 overflow-hidden mt-1 z-0 cursor-pointer group" href="https://www.lanacion.com.ar/economia/las-acciones-argentinas-rebotan-hasta-casi-9-en-wall-street-y-el-riesgo-pais-se-aleja-de-los-1000-nid04122026/" rel="noopener noreferrer" target="_blank">
+<h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Fuerte repunte de acciones argentinas en Wall Street y caída del riesgo país</h2>
+</a>
+<div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
+<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>Rebote de hasta 10%</b> en los ADRs argentinos en Wall Street, liderados por el sector bancario.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>El índice de riesgo país elaborado por JP Morgan <b>cede más del 6% y se aleja de los 1000 puntos básicos</b>, ubicándose en mínimos de dos semanas.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto positivo porque refleja una recuperación en la confianza de los inversores internacionales hacia los activos financieros locales y reduce el costo de endeudamiento soberano.
+                    </div>
+<div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
+<div class="flex flex-wrap gap-1.5">
+<span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#RIESGO PAÍS</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#ACCIONES ARGENTINAS</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#WALL STREET</span>
+</div>
+<span class="text-[10px] font-bold bg-yellow-500/20 text-yellow-500 px-2 py-0.5 rounded border border-yellow-500/30 mt-2 inline-block">🗞️ Cubierto por 3 medios</span>
+</div>
+</article>
 <article class="tarjeta-noticia bg-[#0f172a]/60 backdrop-blur-xl border border-white/10 hover:border-[#00E5FF]/50 transition-all duration-300 shadow-[0_8px_30px_rgb(0,0,0,0.3)] rounded-xl p-6 flex flex-col border-t-4 border-t-rose-500 h-[380px] overflow-hidden relative" data-categoria="ECONOMÍA" data-impacto="4" data-url="https://www.ambito.com/economia/dolar-presion-y-poco-margen-bajar-las-tasas-que-anticipan-los-bancos-2027-n6352362">
 <div class="flex justify-between items-start mb-3 shrink-0 select-none">
 <div class="flex flex-col gap-2 max-w-[70%]">
@@ -17,8 +45,8 @@
 <h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Expectativas cambiarias y presiones sobre el dólar para el año electoral 2027</h2>
 </a>
 <div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span>La <b>City</b> y analistas de Wall Street proyectan una marcada presión sobre el <b>dólar</b> y un margen acotado para bajar las tasas durante el año electoral 2027.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Se diluye el efecto del "Brasil barato" debido a la combinación de un real fortalecido frente al dólar y la continua devaluación del peso.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque anticipa tensiones cambiarias persistentes y mayores costos de cobertura para los inversores locales en el tramo preelectoral.
-                    </div>
+<span class="text-[#00E5FF] font-bold mr-2">▪</span>La <b>City</b> y analistas de Wall Street proyectan una marcada presión sobre el <b>dólar</b> y un margen acotado para bajar las tasas durante el año electoral 2027.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Se diluye el efecto del "Brasil barato" debido a la combinación de un real fortalecido frente al dólar y la continua devaluación del peso.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque anticipa tensiones cambiarias persistentes y mayores costos de cobertura para los inversores locales en el tramo preelectoral.
+                    </br></br></div>
 <div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
 <div class="flex flex-wrap gap-1.5">
 <span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#DÓLAR</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#TASAS</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#ELECCIONES</span>
@@ -127,8 +155,8 @@
 <h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Derrumbe histórico del Bitcoin perfora la línea de los u$s54.000 y genera tensión global</h2>
 </a>
 <div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>Bitcoin</b> sufre un desplome masivo de hasta el <b>12%</b> en un solo día, perforando la línea de los <b>u$s54.000</b> y tocando mínimos de dos años.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Analistas de <b>JP Morgan</b> proyectan por primera vez escenarios a 10 años para la criptomoneda en medio de crecientes amenazas a su seguridad.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque afecta la liquidez global de activos de riesgo y repercute fuertemente en el humor inversor cripto local.
-                    </br></br></div>
+<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>Bitcoin</b> sufre un desplome masivo de hasta el <b>12%</b> en un solo día, perforando la línea de los <b>u$s54.000</b> y tocando mínimos de dos años.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Analistas de <b>JP Morgan</b> proyectan por primera vez escenarios a 10 años para la criptomoneda en medio de crecientes amenazas a su seguridad.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque afecta la liquidez global de activos de riesgo y repercute fuertemente en el humor inversor cripto local.
+                    </div>
 <div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
 <div class="flex flex-wrap gap-1.5">
 <span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#BITCOIN</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#CRIPTOMONEDAS</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#MERCADOS GLOBALES</span>
@@ -155,8 +183,8 @@
 <h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Tensión en el Senado por el Presupuesto 2027 y el financiamiento universitario</h2>
 </a>
 <div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span>El Senado demora el dictamen del <b>Presupuesto 2027</b> para evitar un veto presidencial de <b>Javier Milei</b> vinculado al financiamiento universitario.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>El oficialismo cuestiona duramente las modificaciones introducidas por la oposición, advirtiendo sobre desvíos fiscales que complican las metas de déficit.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque genera incertidumbre institucional y fiscal sobre la gobernabilidad y el cumplimiento del plan económico del Ejecutivo.
-                    </br></br></div>
+<span class="text-[#00E5FF] font-bold mr-2">▪</span>El Senado demora el dictamen del <b>Presupuesto 2027</b> para evitar un veto presidencial de <b>Javier Milei</b> vinculado al financiamiento universitario.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>El oficialismo cuestiona duramente las modificaciones introducidas por la oposición, advirtiendo sobre desvíos fiscales que complican las metas de déficit.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque genera incertidumbre institucional y fiscal sobre la gobernabilidad y el cumplimiento del plan económico del Ejecutivo.
+                    </div>
 <div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
 <div class="flex flex-wrap gap-1.5">
 <span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#PRESUPUESTO 2027</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#SENADO</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#POLÍTICA FISCAL</span>
@@ -183,8 +211,8 @@
 <h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Riesgo país supera los 1.000 puntos y se dispara la cobertura cambiaria electoral</h2>
 </a>
 <div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span>Los bonos argentinos caen en Wall Street y el <b>riesgo país</b> supera nuevamente la barrera de los <b>1.000 puntos</b> básico, presionado por dudas sobre reservas y pagos de deuda.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>La cobertura cambiaria superó los <b>u$s17.000 millones</b>, anticipando un clima electoral tenso que encarece la tasa forward de bonos post-2027 por encima del <b>40%</b>.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque refleja la desconfianza del mercado financiero internacional sobre la sostenibilidad de la deuda argentina a mediano plazo.
-                    </br></br></div>
+<span class="text-[#00E5FF] font-bold mr-2">▪</span>Los bonos argentinos caen en Wall Street y el <b>riesgo país</b> supera nuevamente la barrera de los <b>1.000 puntos</b> básico, presionado por dudas sobre reservas y pagos de deuda.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>La cobertura cambiaria superó los <b>u$s17.000 millones</b>, anticipando un clima electoral tenso que encarece la tasa forward de bonos post-2027 por encima del <b>40%</b>.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque refleja la desconfianza del mercado financiero internacional sobre la sostenibilidad de la deuda argentina a mediano plazo.
+                    </div>
 <div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
 <div class="flex flex-wrap gap-1.5">
 <span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#RIESGO PAÍS</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#BONOS</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#DÓLAR</span>
@@ -211,40 +239,12 @@
 <h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Polémica por el nuevo informe de pobreza de la UCA que trepa al 43,4%</h2>
 </a>
 <div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span>El Gobierno cuestionó fuertemente el informe elaborado por la <b>UCA</b> que ubicó la tasa de pobreza en el <b>43,4%</b>, el nivel más alto desde 2022.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Desde el oficialismo remarcaron diferencias metodológicas y de criterios en la medición social difundida en las últimas horas.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto neutral porque, aunque reaviva el debate sobre el costo social del ajuste, no altera de forma directa las variables financieras a corto plazo.
-                    </br></br></div>
+<span class="text-[#00E5FF] font-bold mr-2">▪</span>El Gobierno cuestionó fuertemente el informe elaborado por la <b>UCA</b> que ubicó la tasa de pobreza en el <b>43,4%</b>, el nivel más alto desde 2022.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Desde el oficialismo remarcaron diferencias metodológicas y de criterios en la medición social difundida en las últimas horas.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto neutral porque, aunque reaviva el debate sobre el costo social del ajuste, no altera de forma directa las variables financieras a corto plazo.
+                    </div>
 <div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
 <div class="flex flex-wrap gap-1.5">
 <span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#POBREZA</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#UCA</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#GOBIERNO</span>
 </div>
 <span class="text-[10px] font-bold bg-yellow-500/20 text-yellow-500 px-2 py-0.5 rounded border border-yellow-500/30 mt-2 inline-block">🗞️ Cubierto por 2 medios</span>
-</div>
-</article>
-<article class="tarjeta-noticia bg-[#0f172a]/60 backdrop-blur-xl border border-white/10 hover:border-[#00E5FF]/50 transition-all duration-300 shadow-[0_8px_30px_rgb(0,0,0,0.3)] rounded-xl p-6 flex flex-col border-t-4 border-t-gray-500 h-[380px] overflow-hidden relative" data-categoria="POLÍTICA" data-impacto="3" data-url="https://www.ambito.com/politica/milei-busca-consolidar-el-alineamiento-eeuu-traves-nuevos-acuerdos-internacionales-n6351541">
-<div class="flex justify-between items-start mb-3 shrink-0 select-none">
-<div class="flex flex-col gap-2 max-w-[70%]">
-<div class="flex flex-wrap gap-2 text-[11px] font-bold tracking-wide">
-<span class="bg-indigo-900/40 text-indigo-400 border border-indigo-500/30 px-2 py-1 rounded-md whitespace-nowrap">POLÍTICA</span>
-<span class="bg-[#1A1A1A]/80 text-gray-300 px-2 py-1 rounded-md border border-[#2A2A2A] whitespace-nowrap">⚪ NEUTRAL</span>
-</div>
-<span class="text-xs md:text-sm text-[#00E5FF] font-black font-mono tracking-wide uppercase break-words">IPROFESIONAL, TN, ÁMBITO</span>
-</div>
-<div class="flex flex-col items-end gap-2 shrink-0 z-10">
-<button class="btn-guardar text-xl opacity-50 hover:opacity-100 hover:scale-110 transition-all cursor-pointer" data-url="https://www.ambito.com/politica/milei-busca-consolidar-el-alineamiento-eeuu-traves-nuevos-acuerdos-internacionales-n6351541" title="Guardar noticia">🔖</button>
-<span class="tiempo-noticia text-gray-400 text-[10px] font-mono bg-[#1A1A1A]/80 border border-[#2A2A2A] px-2 py-1 rounded" data-timestamp="2026-12-02T08:09:00-03:00"></span>
-<span class="badge-leida hidden text-[9px] font-bold bg-rose-500/20 text-rose-400 border border-rose-500/30 px-1.5 py-0.5 rounded tracking-widest uppercase">LEÍDA</span>
-</div>
-</div>
-<a class="ln-link block mb-2 shrink-0 overflow-hidden mt-1 z-0 cursor-pointer group" href="https://www.ambito.com/politica/milei-busca-consolidar-el-alineamiento-eeuu-traves-nuevos-acuerdos-internacionales-n6351541" rel="noopener noreferrer" target="_blank">
-<h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Negociaciones legislativas, agenda con EE.UU. y alianza electoral con el PRO</h2>
-</a>
-<div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span>El Gobierno envió al Congreso el acuerdo comercial con <b>EE.UU.</b> para ser debatido en sesiones extraordinarias y consolidar la alianza con <b>Trump</b>.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>La administración libertaria postergó hasta enero el acuerdo electoral con el <b>PRO</b>, condicionándolo al apoyo legislativo, tras enfrentar trabas en el Senado con el Presupuesto.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto neutro porque la fricción en el Congreso genera ruido político de corto plazo, aunque se compensa parcialmente con señales de alineamiento internacional y alianzas estratégicas.
-                    </div>
-<div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
-<div class="flex flex-wrap gap-1.5">
-<span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#CONGRESO</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#PRO</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#EE.UU.</span>
-</div>
-<span class="text-[10px] font-bold bg-yellow-500/20 text-yellow-500 px-2 py-0.5 rounded border border-yellow-500/30 mt-2 inline-block">🗞️ Cubierto por 3 medios</span>
 </div>
 </article>
