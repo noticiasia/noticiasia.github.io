@@ -552,6 +552,10 @@ html_completo = f"""<!DOCTYPE html>
         @keyframes ticker {{ 0% {{ transform: translateX(100vw); }} 100% {{ transform: translateX(-100%); }} }}
         .animate-ticker {{ display: inline-flex; white-space: nowrap; animation: ticker 35s linear infinite; }}
         .animate-ticker:hover {{ animation-play-state: paused; }}
+        @media (prefers-reduced-motion: reduce) {{
+            body {{ scroll-behavior: auto; }}
+            .animate-ticker {{ animation: none; white-space: normal; }}
+        }}
         article b {{ color: #00E5FF; font-weight: 800; background: rgba(0, 229, 255, 0.12); padding: 0 4px; border-radius: 4px; border: 1px solid rgba(0, 229, 255, 0.2);}}
         ::-webkit-scrollbar {{ width: 6px; }}
         ::-webkit-scrollbar-track {{ background: transparent; }}
@@ -582,7 +586,7 @@ html_completo = f"""<!DOCTYPE html>
 
             <div class="space-y-3 mt-2">
                 <button id="btn-ver-principales" class="nav-btn w-full glass-panel hover:bg-white/10 text-white rounded-xl py-3.5 text-xs font-bold transition tracking-wider shadow-lg flex items-center justify-between px-4 ring-1 ring-[#00E5FF]/50 text-[#00E5FF]">
-                    <span class="flex items-center gap-2">🏠 Feed</span>
+                    <span class="flex items-center gap-2">🏠 Inicio</span>
                 </button>
                 <button id="btn-ver-guardadas" class="nav-btn w-full glass-panel hover:bg-white/10 text-gray-300 rounded-xl py-3.5 text-xs font-bold transition tracking-wider shadow-lg flex items-center justify-between px-4">
                     <span class="flex items-center gap-2">🔖 Guardadas</span>
@@ -599,22 +603,22 @@ html_completo = f"""<!DOCTYPE html>
         </div>
 
         <div class="p-6 border-t border-white/5 bg-[#0f172a]/50 flex flex-col gap-2">
-            <a href="https://www.linkedin.com/in/brian-yapura-061522156/" target="_blank" class="w-full bg-[#1A1A1A] hover:bg-[#2A2A2A] border border-white/10 rounded-xl p-3 flex justify-center items-center gap-3 transition shadow-lg cursor-pointer">
+            <a href="https://www.linkedin.com/in/brian-yapura-061522156/" target="_blank" rel="noopener noreferrer" class="w-full bg-[#1A1A1A] hover:bg-[#2A2A2A] border border-white/10 rounded-xl p-3 flex justify-center items-center gap-3 transition shadow-lg cursor-pointer">
                 <span class="text-white font-semibold text-xs tracking-wide">Conocé mi perfil en LinkedIn</span>
             </a>
             <p class="text-[8px] text-gray-500 font-mono text-center tracking-wider mt-1">Monitor desarrollado de forma profesional</p>
         </div>
     </aside>
 
-    <nav class="md:hidden fixed bottom-0 left-0 w-full glass-panel z-50 flex justify-around items-center p-3 pb-safe border-t shadow-[0_-10px_40px_rgba(0,0,0,0.5)]">
+    <nav aria-label="Navegación principal" class="md:hidden fixed bottom-0 left-0 w-full glass-panel z-50 flex justify-around items-center p-3 pb-safe border-t shadow-[0_-10px_40px_rgba(0,0,0,0.5)]">
         <button id="m-btn-feed" class="nav-btn-mobile flex flex-col items-center gap-1 text-[#00E5FF]">
             <span class="text-xl">🏠</span>
-            <span class="text-[9px] font-bold tracking-wider">FEED</span>
+            <span class="text-[9px] font-bold tracking-wider">INICIO</span>
         </button>
         <button id="m-btn-guardadas" class="nav-btn-mobile flex flex-col items-center gap-1 text-gray-500 relative">
             <span class="text-xl">🔖</span>
             <span id="m-cont-guardadas" class="absolute -top-1 -right-2 bg-rose-500 text-white text-[8px] font-bold px-1.5 rounded-full border border-black font-mono">0</span>
-            <span class="text-[9px] font-bold tracking-wider">SAVED</span>
+            <span class="text-[9px] font-bold tracking-wider">GUARDADAS</span>
         </button>
         <button id="m-btn-leidas" class="nav-btn-mobile flex flex-col items-center gap-1 text-gray-500 relative">
             <span class="text-xl">👁️</span>
@@ -641,7 +645,7 @@ html_completo = f"""<!DOCTYPE html>
         <div class="sticky top-0 z-30 w-full glass-panel border-b py-3 px-4 md:px-8 shadow-xl transition-all">
             <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-4 items-center justify-between">
                 <div class="relative w-full md:w-1/2">
-                    <input type="text" id="buscador" placeholder="Buscar Boca, YPF, inflación..." class="w-full bg-black/40 border border-white/10 rounded-full px-5 py-2.5 text-sm text-white focus:outline-none focus:border-[#00E5FF]/50 transition shadow-inner pl-10 placeholder-gray-500 font-mono">
+                    <input type="text" id="buscador" aria-label="Buscar noticias" placeholder="Buscar Boca, YPF, inflación..." class="w-full bg-black/40 border border-white/10 rounded-full px-5 py-2.5 text-sm text-white focus:outline-none focus:border-[#00E5FF]/50 transition shadow-inner pl-10 placeholder-gray-500 font-mono">
                     <span class="absolute left-3.5 top-2.5 text-gray-500">🔍</span>
                 </div>
                 <div class="flex w-full md:w-auto items-center justify-between gap-4">
@@ -683,10 +687,38 @@ html_completo = f"""<!DOCTYPE html>
         let limitNoticias = 12;
         let sortByImpacto = false;
 
+        function leerListaStorage(clave) {{
+            try {{
+                const valor = localStorage.getItem(clave);
+                const lista = valor ? JSON.parse(valor) : [];
+                return Array.isArray(lista) ? lista.filter(item => typeof item === "string") : [];
+            }} catch (error) {{
+                console.warn("No se pudieron leer los datos guardados.", error);
+                return [];
+            }}
+        }}
+
+        function guardarListaStorage(clave, lista) {{
+            try {{
+                localStorage.setItem(clave, JSON.stringify(lista));
+            }} catch (error) {{
+                console.warn("No se pudieron guardar los cambios en este navegador.", error);
+            }}
+        }}
+
+        function borrarDatosStorage() {{
+            try {{
+                localStorage.removeItem("noticias_leidas");
+                localStorage.removeItem("noticias_guardadas");
+            }} catch (error) {{
+                console.warn("No se pudieron borrar los datos guardados.", error);
+            }}
+        }}
+
         function cargarAlmacenamiento() {{
             return {{
-                leidas: JSON.parse(localStorage.getItem('noticias_leidas') || '[]'),
-                guardadas: JSON.parse(localStorage.getItem('noticias_guardadas') || '[]')
+                leidas: leerListaStorage("noticias_leidas"),
+                guardadas: leerListaStorage("noticias_guardadas")
             }};
         }}
 
@@ -769,8 +801,8 @@ html_completo = f"""<!DOCTYPE html>
                         data.guardadas.push(url);
                         data.leidas = data.leidas.filter(u => u !== url);
                     }}
-                    localStorage.setItem('noticias_guardadas', JSON.stringify(data.guardadas));
-                    localStorage.setItem('noticias_leidas', JSON.stringify(data.leidas));
+                    guardarListaStorage('noticias_guardadas', data.guardadas);
+                    guardarListaStorage('noticias_leidas', data.leidas);
                     
                     if(vistaActual === "guardadas" || vistaActual === "principales") {{
                         art.style.opacity = "0"; art.style.transform = "scale(0.95)";
@@ -785,10 +817,10 @@ html_completo = f"""<!DOCTYPE html>
                     if (vistaActual !== "principales") return;
                     
                     const url = art.getAttribute('data-url');
-                    let leidas = JSON.parse(localStorage.getItem('noticias_leidas') || '[]');
+                    let leidas = leerListaStorage('noticias_leidas');
                     if (!leidas.includes(url)) {{
                         leidas.push(url);
-                        localStorage.setItem('noticias_leidas', JSON.stringify(leidas));
+                        guardarListaStorage('noticias_leidas', leidas);
                     }}
                     
                     setTimeout(() => {{
@@ -881,8 +913,7 @@ html_completo = f"""<!DOCTYPE html>
 
         document.getElementById('btn-reset-leidas').addEventListener('click', () => {{
             if(confirm("¿Seguro que querés resetear tu historial local y guardados?")) {{
-                localStorage.removeItem('noticias_leidas');
-                localStorage.removeItem('noticias_guardadas');
+                borrarDatosStorage();
                 cambiarVista('principales', 'ÚLTIMAS NOTICIAS');
             }}
         }});
