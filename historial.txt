@@ -1,3 +1,31 @@
+<article class="tarjeta-noticia bg-[#0f172a]/60 backdrop-blur-xl border border-white/10 hover:border-[#00E5FF]/50 transition-all duration-300 shadow-[0_8px_30px_rgb(0,0,0,0.3)] rounded-xl p-6 flex flex-col border-t-4 border-t-emerald-500 h-[380px] overflow-hidden relative" data-categoria="ECONOMÍA" data-impacto="4" data-url="https://www.lanacion.com.ar/politica/cadena-nacional-el-discurso-completo-de-javier-milei-y-el-sentido-de-sus-principales-afirmaciones-nid22122026/">
+<div class="flex justify-between items-start mb-3 shrink-0 select-none">
+<div class="flex flex-col gap-2 max-w-[70%]">
+<div class="flex flex-wrap gap-2 text-[11px] font-bold tracking-wide">
+<span class="bg-blue-900/40 text-blue-400 border border-blue-500/30 px-2 py-1 rounded-md whitespace-nowrap">ECONOMÍA</span>
+<span class="bg-[#1A1A1A]/80 text-gray-300 px-2 py-1 rounded-md border border-[#2A2A2A] whitespace-nowrap">🟢 POSITIVO</span>
+</div>
+<span class="text-xs md:text-sm text-[#00E5FF] font-black font-mono tracking-wide uppercase break-words">LA NACION, IPROFESIONAL, ÁMBITO, TN</span>
+</div>
+<div class="flex flex-col items-end gap-2 shrink-0 z-10">
+<button class="btn-guardar text-xl opacity-50 hover:opacity-100 hover:scale-110 transition-all cursor-pointer" data-url="https://www.lanacion.com.ar/politica/cadena-nacional-el-discurso-completo-de-javier-milei-y-el-sentido-de-sus-principales-afirmaciones-nid22122026/" title="Guardar noticia">🔖</button>
+<span class="tiempo-noticia text-gray-400 text-[10px] font-mono bg-[#1A1A1A]/80 border border-[#2A2A2A] px-2 py-1 rounded" data-timestamp="2026-12-23T00:58:08.753Z"></span>
+<span class="badge-leida hidden text-[9px] font-bold bg-rose-500/20 text-rose-400 border border-rose-500/30 px-1.5 py-0.5 rounded tracking-widest uppercase">LEÍDA</span>
+</div>
+</div>
+<a class="ln-link block mb-2 shrink-0 overflow-hidden mt-1 z-0 cursor-pointer group" href="https://www.lanacion.com.ar/politica/cadena-nacional-el-discurso-completo-de-javier-milei-y-el-sentido-de-sus-principales-afirmaciones-nid22122026/" rel="noopener noreferrer" target="_blank">
+<h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Milei blinda su modelo económico en cadena nacional y destaca un "muro" anti-corrida</h2>
+</a>
+<div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
+<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>Javier Milei</b> ratificó en cadena nacional que no aflojará el ajuste fiscal y anunció una estrategia con un "muro" de <b>u$s120.000 millones</b> para blindar el dólar en <b>2027</b>.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>En paralelo, el Congreso sancionó el <b>Presupuesto 2027</b> y el Gobierno concretó la privatización de <b>AySA</b> por <b>u$s340 millones</b> para cancelar deuda.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto positivo para el inversor porque consolida el ancla fiscal y las herramientas de contención cambiaria, reduciendo riesgos de desestabilización a corto plazo.
+                    </div>
+<div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
+<div class="flex flex-wrap gap-1.5">
+<span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#MODELO ECONÓMICO</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#AJUSTE FISCAL</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#BLINDAJE CAMBIARIO</span>
+</div>
+<span class="text-[10px] font-bold bg-yellow-500/20 text-yellow-500 px-2 py-0.5 rounded border border-yellow-500/30 mt-2 inline-block">🗞️ Cubierto por 4 medios</span>
+</div>
+</article>
 <article class="tarjeta-noticia bg-[#0f172a]/60 backdrop-blur-xl border border-white/10 hover:border-[#00E5FF]/50 transition-all duration-300 shadow-[0_8px_30px_rgb(0,0,0,0.3)] rounded-xl p-6 flex flex-col border-t-4 border-t-emerald-500 h-[380px] overflow-hidden relative" data-categoria="MERCADOS" data-impacto="3" data-url="https://www.ambito.com/finanzas/el-dolar-oficial-vuelve-la-mira-la-city-luego-tres-subas-consecutivas-y-la-antesala-los-pagos-deuda-n6358438">
 <div class="flex justify-between items-start mb-3 shrink-0 select-none">
 <div class="flex flex-col gap-2 max-w-[70%]">
@@ -17,8 +45,8 @@
 <h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Dólar oficial frena su marcha alcista en rueda de debilidad regional</h2>
 </a>
 <div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span>El <b>dólar oficial</b> interrumpió una racha de tres subas consecutivas, operando a más de <b>24% del techo de banda</b>.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>La rueda cambiaria local acompañó la debilidad generalizada de las monedas emergentes y regionales.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto positivo para la estabilidad cambiaria a corto plazo al moderar la presión alcista en la previa de pagos de deuda.
-                    </div>
+<span class="text-[#00E5FF] font-bold mr-2">▪</span>El <b>dólar oficial</b> interrumpió una racha de tres subas consecutivas, operando a más de <b>24% del techo de banda</b>.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>La rueda cambiaria local acompañó la debilidad generalizada de las monedas emergentes y regionales.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto positivo para la estabilidad cambiaria a corto plazo al moderar la presión alcista en la previa de pagos de deuda.
+                    </br></br></div>
 <div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
 <div class="flex flex-wrap gap-1.5">
 <span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#DÓLAR OFICIAL</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#DIVISAS</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#FINANZAS</span>
@@ -722,8 +750,8 @@
 <h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Movimientos corporativos y sectoriales: Adecoagro apunta al negocio lácteo y YPF lanza billetera digital</h2>
 </a>
 <div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>Adecoagro</b> negocia la incorporación de activos de <b>SanCor y ARSA</b> para liderar el mercado lácteo nacional.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span><b>YPF</b> presentó un plan estratégico para competir en el rubro fintech con el lanzamiento de su propia superbilletera digital con QR.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto neutral porque muestra dinamismo empresarial a nivel microeconómico, pero con efectos sectoriales específicos que no alteran la macroeconomía general.
-                    </br></br></div>
+<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>Adecoagro</b> negocia la incorporación de activos de <b>SanCor y ARSA</b> para liderar el mercado lácteo nacional.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span><b>YPF</b> presentó un plan estratégico para competir en el rubro fintech con el lanzamiento de su propia superbilletera digital con QR.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto neutral porque muestra dinamismo empresarial a nivel microeconómico, pero con efectos sectoriales específicos que no alteran la macroeconomía general.
+                    </div>
 <div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
 <div class="flex flex-wrap gap-1.5">
 <span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#EMPRESAS</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#YPF</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#ADECOAGRO</span>
@@ -776,8 +804,8 @@
 <h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Criptomonedas bajo presión: desplome anual del Bitcoin y mayores operativos de fraude en EE.UU.</h2>
 </a>
 <div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span>El <b>Bitcoin</b> registró una caída del <b>50% en el año</b>, borrando las ganancias acumuladas desde el lanzamiento de los fondos cripto en Wall Street.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Autoridades de EE.UU. incautaron <b>48 dominios web</b> y avanzaron contra redes de fraudes vinculadas a activos digitales.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque refleja un deterioro severo en la confianza global hacia los activos digitales, castigando las carteras con exposición cripto.
-                    </br></br></div>
+<span class="text-[#00E5FF] font-bold mr-2">▪</span>El <b>Bitcoin</b> registró una caída del <b>50% en el año</b>, borrando las ganancias acumuladas desde el lanzamiento de los fondos cripto en Wall Street.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Autoridades de EE.UU. incautaron <b>48 dominios web</b> y avanzaron contra redes de fraudes vinculadas a activos digitales.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque refleja un deterioro severo en la confianza global hacia los activos digitales, castigando las carteras con exposición cripto.
+                    </div>
 <div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
 <div class="flex flex-wrap gap-1.5">
 <span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#BITCOIN</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#CRIPTOMONEDAS</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#REGULACIÓN</span>
@@ -803,8 +831,8 @@
 <h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Vencimientos de deuda y bonos: el Gobierno asegura los dólares para enero y el riesgo país perfora los 800 puntos</h2>
 </a>
 <div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>US$ 4.400 millones</b> es el monto que afrontará el Ministerio de Economía el próximo <b>9 de enero</b> con los bonistas.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>El <b>riesgo país</b> perforó la barrera de los <b>800 puntos</b>, consolidando una baja en los rendimientos de la deuda soberana.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto positivo porque demuestra solvencia financiera a corto plazo y reduce la prima de riesgo, aliviando las condiciones de financiamiento para el mercado local.
-                    </br></br></div>
+<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>US$ 4.400 millones</b> es el monto que afrontará el Ministerio de Economía el próximo <b>9 de enero</b> con los bonistas.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>El <b>riesgo país</b> perforó la barrera de los <b>800 puntos</b>, consolidando una baja en los rendimientos de la deuda soberana.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto positivo porque demuestra solvencia financiera a corto plazo y reduce la prima de riesgo, aliviando las condiciones de financiamiento para el mercado local.
+                    </div>
 <div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
 <div class="flex flex-wrap gap-1.5">
 <span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#DEUDA</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#BONOS</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#RIESGO PAÍS</span>
@@ -831,8 +859,8 @@
 <h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">La evasión del IVA salta al 45,5% y el Gobierno se compromete ante el FMI a reducirla</h2>
 </a>
 <div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>La evasión del IVA saltó al 45,5%</b> según un informe de la Universidad Austral, tras seis años de tendencia a la baja.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Ante este panorama, <b>el equipo económico se comprometió formalmente ante el FMI</b> a implementar medidas para reducir dicha brecha fiscal.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque la alta informalidad y evasión tributaria complican las metas de déficit cero y obligan a una mayor presión sobre el sector formal.
-                    </br></br></div>
+<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>La evasión del IVA saltó al 45,5%</b> según un informe de la Universidad Austral, tras seis años de tendencia a la baja.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Ante este panorama, <b>el equipo económico se comprometió formalmente ante el FMI</b> a implementar medidas para reducir dicha brecha fiscal.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque la alta informalidad y evasión tributaria complican las metas de déficit cero y obligan a una mayor presión sobre el sector formal.
+                    </div>
 <div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
 <div class="flex flex-wrap gap-1.5">
 <span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#EVASIÓN FISCAL</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#IVA</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#FMI</span>
@@ -858,8 +886,8 @@
 <h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">La actividad económica encadena su cuarta caída anual consecutiva y se achica el crecimiento proyectado para el 2026</h2>
 </a>
 <div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>La actividad económica acumuló su cuarta caída anual consecutiva en octubre</b>, dejando un crecimiento proyectado para 2026 menor al <b>1%</b>.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Las consultoras privadas <b>recortaron drásticamente sus pronósticos de crecimiento</b> de cara a un desafiante año electoral.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque la debilidad en la recuperación de la actividad económica presiona sobre los activos locales y la sustentabilidad fiscal y política del modelo.
-                    </br></br></div>
+<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>La actividad económica acumuló su cuarta caída anual consecutiva en octubre</b>, dejando un crecimiento proyectado para 2026 menor al <b>1%</b>.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Las consultoras privadas <b>recortaron drásticamente sus pronósticos de crecimiento</b> de cara a un desafiante año electoral.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque la debilidad en la recuperación de la actividad económica presiona sobre los activos locales y la sustentabilidad fiscal y política del modelo.
+                    </div>
 <div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
 <div class="flex flex-wrap gap-1.5">
 <span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#ACTIVIDAD ECONÓMICA</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#RECESIÓN</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#PROYECCIONES 2026</span>
@@ -886,8 +914,8 @@
 <h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">La CGT advierte que la conflictividad irá en aumento y mantiene la tensión con el Gobierno tras el miniparo</h2>
 </a>
 <div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>La CGT ratificó que la conflictividad laboral irá en aumento</b> tras haber realizado una medida de fuerza de cuatro horas con impacto dispar.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>El Gobierno respondió dictando la <b>conciliación obligatoria por 15 días</b> para frenar el paro aeronáutico previsto para las fiestas.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque el incremento de la conflictividad laboral y sindical genera incertidumbre sobre la gobernabilidad y la estabilidad de las reformas económicas.
-                    </br></br></div>
+<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>La CGT ratificó que la conflictividad laboral irá en aumento</b> tras haber realizado una medida de fuerza de cuatro horas con impacto dispar.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>El Gobierno respondió dictando la <b>conciliación obligatoria por 15 días</b> para frenar el paro aeronáutico previsto para las fiestas.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque el incremento de la conflictividad laboral y sindical genera incertidumbre sobre la gobernabilidad y la estabilidad de las reformas económicas.
+                    </div>
 <div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
 <div class="flex flex-wrap gap-1.5">
 <span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#CGT</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#PAROS</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#CONFLICTIVIDAD LABORAL</span>
