@@ -1,3 +1,31 @@
+<article class="tarjeta-noticia bg-[#0f172a]/60 backdrop-blur-xl border border-white/10 hover:border-[#00E5FF]/50 transition-all duration-300 shadow-[0_8px_30px_rgb(0,0,0,0.3)] rounded-xl p-6 flex flex-col border-t-4 border-t-gray-500 h-[380px] overflow-hidden relative" data-categoria="POLÍTICA" data-impacto="3" data-url="https://www.lanacion.com.ar/politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-y-pidio-reafirmar-el-rumbo-en-2027-nid25122026/">
+<div class="flex justify-between items-start mb-3 shrink-0 select-none">
+<div class="flex flex-col gap-2 max-w-[70%]">
+<div class="flex flex-wrap gap-2 text-[11px] font-bold tracking-wide">
+<span class="bg-indigo-900/40 text-indigo-400 border border-indigo-500/30 px-2 py-1 rounded-md whitespace-nowrap">POLÍTICA</span>
+<span class="bg-[#1A1A1A]/80 text-gray-300 px-2 py-1 rounded-md border border-[#2A2A2A] whitespace-nowrap">⚪ NEUTRAL</span>
+</div>
+<span class="text-xs md:text-sm text-[#00E5FF] font-black font-mono tracking-wide uppercase break-words">LA NACION, IPROFESIONAL, TN</span>
+</div>
+<div class="flex flex-col items-end gap-2 shrink-0 z-10">
+<button class="btn-guardar text-xl opacity-50 hover:opacity-100 hover:scale-110 transition-all cursor-pointer" data-url="https://www.lanacion.com.ar/politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-y-pidio-reafirmar-el-rumbo-en-2027-nid25122026/" title="Guardar noticia">🔖</button>
+<span class="tiempo-noticia text-gray-400 text-[10px] font-mono bg-[#1A1A1A]/80 border border-[#2A2A2A] px-2 py-1 rounded" data-timestamp="2026-12-25T15:58:50.404Z"></span>
+<span class="badge-leida hidden text-[9px] font-bold bg-rose-500/20 text-rose-400 border border-rose-500/30 px-1.5 py-0.5 rounded tracking-widest uppercase">LEÍDA</span>
+</div>
+</div>
+<a class="ln-link block mb-2 shrink-0 overflow-hidden mt-1 z-0 cursor-pointer group" href="https://www.lanacion.com.ar/politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-y-pidio-reafirmar-el-rumbo-en-2027-nid25122026/" rel="noopener noreferrer" target="_blank">
+<h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Balance presidencial y proyecciones electorales para 2027</h2>
+</a>
+<div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
+<span class="text-[#00E5FF] font-bold mr-2">▪</span>El presidente <b>Javier Milei</b> difundió un mensaje navideño donde aseguró que la inflación se acerca a su <b>"inevitable final"</b> y destacó los resultados en seguridad.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>El mandatario ratificó el rumbo económico y calificó a <b>2027</b> como el año más importante de la historia del país, aludiendo a su reelección.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto neutral porque las declaraciones ratifican el rumbo político y económico actual sin modificar las variables financieras de corto plazo de forma directa.
+                    </div>
+<div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
+<div class="flex flex-wrap gap-1.5">
+<span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#POLÍTICA</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#ECONOMÍA</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#2027</span>
+</div>
+<span class="text-[10px] font-bold bg-yellow-500/20 text-yellow-500 px-2 py-0.5 rounded border border-yellow-500/30 mt-2 inline-block">🗞️ Cubierto por 3 medios</span>
+</div>
+</article>
 <article class="tarjeta-noticia bg-[#0f172a]/60 backdrop-blur-xl border border-white/10 hover:border-[#00E5FF]/50 transition-all duration-300 shadow-[0_8px_30px_rgb(0,0,0,0.3)] rounded-xl p-6 flex flex-col border-t-4 border-t-gray-500 h-[380px] overflow-hidden relative" data-categoria="POLÍTICA" data-impacto="2" data-url="https://www.ambito.com/mundo/malvinas-andy-burnham-grabo-un-mensaje-navidad-y-aseguro-que-seguiran-siendo-britanicas-n6359588">
 <div class="flex justify-between items-start mb-3 shrink-0 select-none">
 <div class="flex flex-col gap-2 max-w-[70%]">
@@ -17,8 +45,8 @@
 <h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Polémica política en torno a la entrevista de Milei, repercusiones por criptoactivos y agenda internacional</h2>
 </a>
 <div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span>La entrevista del presidente <b>Javier Milei</b> con Pedro Rosemblat generó un récord de menciones en 2026 con un <b>56% de negatividad en redes</b> (ID: 13), y derivó en un pedido judicial para investigar su vínculo con la publicación de la criptomoneda <b>$LIBRA</b> (ID: 19, ID: 39).<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>En el ámbito internacional, creció la tensión diplomática luego de que el primer ministro británico reafirmara que las Islas Malvinas seguirán siendo británicas (ID: 1, ID: 20), mientras EE.UU. evalúa escenarios frente a Cuba (ID: 7, ID: 23).<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto neutral para los mercados financieros a corto plazo, ya que las fricciones políticas y judiciales no alteran de manera directa los fundamentos macroeconómicos inmediatos.
-                    </div>
+<span class="text-[#00E5FF] font-bold mr-2">▪</span>La entrevista del presidente <b>Javier Milei</b> con Pedro Rosemblat generó un récord de menciones en 2026 con un <b>56% de negatividad en redes</b> (ID: 13), y derivó en un pedido judicial para investigar su vínculo con la publicación de la criptomoneda <b>$LIBRA</b> (ID: 19, ID: 39).<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>En el ámbito internacional, creció la tensión diplomática luego de que el primer ministro británico reafirmara que las Islas Malvinas seguirán siendo británicas (ID: 1, ID: 20), mientras EE.UU. evalúa escenarios frente a Cuba (ID: 7, ID: 23).<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto neutral para los mercados financieros a corto plazo, ya que las fricciones políticas y judiciales no alteran de manera directa los fundamentos macroeconómicos inmediatos.
+                    </br></br></div>
 <div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
 <div class="flex flex-wrap gap-1.5">
 <span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#MILEI</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#CRIPTO</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#MALVINAS</span>
