@@ -1,3 +1,85 @@
+<article class="tarjeta-noticia bg-[#0f172a]/60 backdrop-blur-xl border border-white/10 hover:border-[#00E5FF]/50 transition-all duration-300 shadow-[0_8px_30px_rgb(0,0,0,0.3)] rounded-xl p-6 flex flex-col border-t-4 border-t-gray-500 h-[380px] overflow-hidden relative" data-categoria="POLÍTICA" data-impacto="2" data-url="https://www.iprofesional.com/politica/473361-eeuu-evalua-atacar-cuba-trump-decidira-en-las-proximas-semanas">
+<div class="flex justify-between items-start mb-3 shrink-0 select-none">
+<div class="flex flex-col gap-2 max-w-[70%]">
+<div class="flex flex-wrap gap-2 text-[11px] font-bold tracking-wide">
+<span class="bg-indigo-900/40 text-indigo-400 border border-indigo-500/30 px-2 py-1 rounded-md whitespace-nowrap">POLÍTICA</span>
+<span class="bg-[#1A1A1A]/80 text-gray-300 px-2 py-1 rounded-md border border-[#2A2A2A] whitespace-nowrap">⚪ NEUTRAL</span>
+</div>
+<span class="text-xs md:text-sm text-[#00E5FF] font-black font-mono tracking-wide uppercase break-words">IPROFESIONAL, ÁMBITO, INFOBAE</span>
+</div>
+<div class="flex flex-col items-end gap-2 shrink-0 z-10">
+<button class="btn-guardar text-xl opacity-50 hover:opacity-100 hover:scale-110 transition-all cursor-pointer" data-url="https://www.iprofesional.com/politica/473361-eeuu-evalua-atacar-cuba-trump-decidira-en-las-proximas-semanas" title="Guardar noticia">🔖</button>
+<span class="tiempo-noticia text-gray-400 text-[10px] font-mono bg-[#1A1A1A]/80 border border-[#2A2A2A] px-2 py-1 rounded" data-timestamp="2026-12-26T09:42:00-03:00"></span>
+<span class="badge-leida hidden text-[9px] font-bold bg-rose-500/20 text-rose-400 border border-rose-500/30 px-1.5 py-0.5 rounded tracking-widest uppercase">LEÍDA</span>
+</div>
+</div>
+<a class="ln-link block mb-2 shrink-0 overflow-hidden mt-1 z-0 cursor-pointer group" href="https://www.iprofesional.com/politica/473361-eeuu-evalua-atacar-cuba-trump-decidira-en-las-proximas-semanas" rel="noopener noreferrer" target="_blank">
+<h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Tensión geopolítica en aumento: buque militar de EE.UU. frente a Cuba y advertencias de la administración Trump</h2>
+</a>
+<div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
+<span class="text-[#00E5FF] font-bold mr-2">▪</span>Estados Unidos incrementa la presión sobre Cuba con el despliegue de un <b>buque militar</b> frente a la isla.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>El embajador ante la ONU, <b>Mike Waltz</b>, calificó al régimen cubano como tambaleante y aislado.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto neutral para los mercados argentinos, ya que se trata de un conflicto geopolítico regional en el Caribe sin un correlato directo e inmediato sobre los activos financieros locales.
+                    </div>
+<div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
+<div class="flex flex-wrap gap-1.5">
+<span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#GEOPOLÍTICA</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#CUBA</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#ESTADOS UNIDOS</span>
+</div>
+<span class="text-[10px] font-bold bg-yellow-500/20 text-yellow-500 px-2 py-0.5 rounded border border-yellow-500/30 mt-2 inline-block">🗞️ Cubierto por 3 medios</span>
+</div>
+</article>
+<article class="tarjeta-noticia bg-[#0f172a]/60 backdrop-blur-xl border border-white/10 hover:border-[#00E5FF]/50 transition-all duration-300 shadow-[0_8px_30px_rgb(0,0,0,0.3)] rounded-xl p-6 flex flex-col border-t-4 border-t-rose-500 h-[380px] overflow-hidden relative" data-categoria="MERCADOS" data-impacto="3" data-url="https://tn.com.ar/economia/2026/12/26/el-gobierno-monitorea-el-sistema-electrico-para-evitar-apagones-en-el-verano-las-medidas-para-enfrentar-una-demanda-record/">
+<div class="flex justify-between items-start mb-3 shrink-0 select-none">
+<div class="flex flex-col gap-2 max-w-[70%]">
+<div class="flex flex-wrap gap-2 text-[11px] font-bold tracking-wide">
+<span class="bg-emerald-900/40 text-emerald-400 border border-emerald-500/30 px-2 py-1 rounded-md whitespace-nowrap">MERCADOS</span>
+<span class="bg-[#1A1A1A]/80 text-gray-300 px-2 py-1 rounded-md border border-[#2A2A2A] whitespace-nowrap">🔴 NEGATIVO</span>
+</div>
+<span class="text-xs md:text-sm text-[#00E5FF] font-black font-mono tracking-wide uppercase break-words">TN</span>
+</div>
+<div class="flex flex-col items-end gap-2 shrink-0 z-10">
+<button class="btn-guardar text-xl opacity-50 hover:opacity-100 hover:scale-110 transition-all cursor-pointer" data-url="https://tn.com.ar/economia/2026/12/26/el-gobierno-monitorea-el-sistema-electrico-para-evitar-apagones-en-el-verano-las-medidas-para-enfrentar-una-demanda-record/" title="Guardar noticia">🔖</button>
+<span class="tiempo-noticia text-gray-400 text-[10px] font-mono bg-[#1A1A1A]/80 border border-[#2A2A2A] px-2 py-1 rounded" data-timestamp="2026-12-26T08:41:00.000Z"></span>
+<span class="badge-leida hidden text-[9px] font-bold bg-rose-500/20 text-rose-400 border border-rose-500/30 px-1.5 py-0.5 rounded tracking-widest uppercase">LEÍDA</span>
+</div>
+</div>
+<a class="ln-link block mb-2 shrink-0 overflow-hidden mt-1 z-0 cursor-pointer group" href="https://tn.com.ar/economia/2026/12/26/el-gobierno-monitorea-el-sistema-electrico-para-evitar-apagones-en-el-verano-las-medidas-para-enfrentar-una-demanda-record/" rel="noopener noreferrer" target="_blank">
+<h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Gobierno monitorea el sistema eléctrico y refuerza medidas para evitar apagones ante demanda récord en verano</h2>
+</a>
+<div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
+<span class="text-[#00E5FF] font-bold mr-2">▪</span>La Secretaría de Energía coordina con distribuidoras del AMBA planes para enfrentar una <b>demanda récord</b> de energía.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Se pusieron en marcha <b>centrales de almacenamiento con baterías</b> y nuevos estándares de eficiencia para aires acondicionados.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque una falla sistémica o cortes masivos de suministro eléctrico en el verano perjudicarían seriamente la actividad comercial y la operatividad de las empresas.
+                    </div>
+<div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
+<div class="flex flex-wrap gap-1.5">
+<span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#CRISIS ENERGÉTICA</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#VERANO</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#SERVICIOS PÚBLICOS</span>
+</div>
+</div>
+</article>
+<article class="tarjeta-noticia bg-[#0f172a]/60 backdrop-blur-xl border border-white/10 hover:border-[#00E5FF]/50 transition-all duration-300 shadow-[0_8px_30px_rgb(0,0,0,0.3)] rounded-xl p-6 flex flex-col border-t-4 border-t-gray-500 h-[380px] overflow-hidden relative" data-categoria="ECONOMÍA" data-impacto="2" data-url="https://www.iprofesional.com/economia/473346-el-bcra-dispuso-asueto-para-empleados-bancarios-el-31-de-diciembre">
+<div class="flex justify-between items-start mb-3 shrink-0 select-none">
+<div class="flex flex-col gap-2 max-w-[70%]">
+<div class="flex flex-wrap gap-2 text-[11px] font-bold tracking-wide">
+<span class="bg-blue-900/40 text-blue-400 border border-blue-500/30 px-2 py-1 rounded-md whitespace-nowrap">ECONOMÍA</span>
+<span class="bg-[#1A1A1A]/80 text-gray-300 px-2 py-1 rounded-md border border-[#2A2A2A] whitespace-nowrap">⚪ NEUTRAL</span>
+</div>
+<span class="text-xs md:text-sm text-[#00E5FF] font-black font-mono tracking-wide uppercase break-words">IPROFESIONAL</span>
+</div>
+<div class="flex flex-col items-end gap-2 shrink-0 z-10">
+<button class="btn-guardar text-xl opacity-50 hover:opacity-100 hover:scale-110 transition-all cursor-pointer" data-url="https://www.iprofesional.com/economia/473346-el-bcra-dispuso-asueto-para-empleados-bancarios-el-31-de-diciembre" title="Guardar noticia">🔖</button>
+<span class="tiempo-noticia text-gray-400 text-[10px] font-mono bg-[#1A1A1A]/80 border border-[#2A2A2A] px-2 py-1 rounded" data-timestamp="2026-12-25T17:50:00-03:00"></span>
+<span class="badge-leida hidden text-[9px] font-bold bg-rose-500/20 text-rose-400 border border-rose-500/30 px-1.5 py-0.5 rounded tracking-widest uppercase">LEÍDA</span>
+</div>
+</div>
+<a class="ln-link block mb-2 shrink-0 overflow-hidden mt-1 z-0 cursor-pointer group" href="https://www.iprofesional.com/economia/473346-el-bcra-dispuso-asueto-para-empleados-bancarios-el-31-de-diciembre" rel="noopener noreferrer" target="_blank">
+<h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">El BCRA decreta asueto bancario para el 31 de diciembre tras presión gremial</h2>
+</a>
+<div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
+<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>Asueto bancario</b> dispuesto por el BCRA para el próximo <b>31 de diciembre</b>.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>La medida se toma en respuesta a la <b>presión gremial</b> de los trabajadores del sector.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto neutral porque se trata de una medida administrativa de fin de año que no altera de forma estructural las variables monetarias ni la operatoria financiera de los inversores a mediano plazo.
+                    </div>
+<div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
+<div class="flex flex-wrap gap-1.5">
+<span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#BCRA</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#ASUETO BANCARIO</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#FIN DE AÑO</span>
+</div>
+</div>
+</article>
 <article class="tarjeta-noticia bg-[#0f172a]/60 backdrop-blur-xl border border-white/10 hover:border-[#00E5FF]/50 transition-all duration-300 shadow-[0_8px_30px_rgb(0,0,0,0.3)] rounded-xl p-6 flex flex-col border-t-4 border-t-gray-500 h-[380px] overflow-hidden relative" data-categoria="POLÍTICA" data-impacto="3" data-url="https://www.lanacion.com.ar/politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-y-pidio-reafirmar-el-rumbo-en-2027-nid25122026/">
 <div class="flex justify-between items-start mb-3 shrink-0 select-none">
 <div class="flex flex-col gap-2 max-w-[70%]">
@@ -17,8 +99,8 @@
 <h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Balance presidencial y proyecciones electorales para 2027</h2>
 </a>
 <div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span>El presidente <b>Javier Milei</b> difundió un mensaje navideño donde aseguró que la inflación se acerca a su <b>"inevitable final"</b> y destacó los resultados en seguridad.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>El mandatario ratificó el rumbo económico y calificó a <b>2027</b> como el año más importante de la historia del país, aludiendo a su reelección.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto neutral porque las declaraciones ratifican el rumbo político y económico actual sin modificar las variables financieras de corto plazo de forma directa.
-                    </div>
+<span class="text-[#00E5FF] font-bold mr-2">▪</span>El presidente <b>Javier Milei</b> difundió un mensaje navideño donde aseguró que la inflación se acerca a su <b>"inevitable final"</b> y destacó los resultados en seguridad.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>El mandatario ratificó el rumbo económico y calificó a <b>2027</b> como el año más importante de la historia del país, aludiendo a su reelección.<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto neutral porque las declaraciones ratifican el rumbo político y económico actual sin modificar las variables financieras de corto plazo de forma directa.
+                    </br></br></div>
 <div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
 <div class="flex flex-wrap gap-1.5">
 <span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#POLÍTICA</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#ECONOMÍA</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#2027</span>
@@ -45,8 +127,8 @@
 <h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Polémica política en torno a la entrevista de Milei, repercusiones por criptoactivos y agenda internacional</h2>
 </a>
 <div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span>La entrevista del presidente <b>Javier Milei</b> con Pedro Rosemblat generó un récord de menciones en 2026 con un <b>56% de negatividad en redes</b> (ID: 13), y derivó en un pedido judicial para investigar su vínculo con la publicación de la criptomoneda <b>$LIBRA</b> (ID: 19, ID: 39).<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>En el ámbito internacional, creció la tensión diplomática luego de que el primer ministro británico reafirmara que las Islas Malvinas seguirán siendo británicas (ID: 1, ID: 20), mientras EE.UU. evalúa escenarios frente a Cuba (ID: 7, ID: 23).<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto neutral para los mercados financieros a corto plazo, ya que las fricciones políticas y judiciales no alteran de manera directa los fundamentos macroeconómicos inmediatos.
-                    </div>
+<span class="text-[#00E5FF] font-bold mr-2">▪</span>La entrevista del presidente <b>Javier Milei</b> con Pedro Rosemblat generó un récord de menciones en 2026 con un <b>56% de negatividad en redes</b> (ID: 13), y derivó en un pedido judicial para investigar su vínculo con la publicación de la criptomoneda <b>$LIBRA</b> (ID: 19, ID: 39).<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>En el ámbito internacional, creció la tensión diplomática luego de que el primer ministro británico reafirmara que las Islas Malvinas seguirán siendo británicas (ID: 1, ID: 20), mientras EE.UU. evalúa escenarios frente a Cuba (ID: 7, ID: 23).<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto neutral para los mercados financieros a corto plazo, ya que las fricciones políticas y judiciales no alteran de manera directa los fundamentos macroeconómicos inmediatos.
+                    </br></br></div>
 <div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
 <div class="flex flex-wrap gap-1.5">
 <span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#MILEI</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#CRIPTO</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#MALVINAS</span>
@@ -73,8 +155,8 @@
 <h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Rally navideño en Wall Street, suba de depósitos en dólares y retención de soja en el campo</h2>
 </a>
 <div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>Wall Street registró ganancias</b> en la previa navideña impulsada por una tregua comercial entre EE.UU. y China, mientras el MSCI Merval creció y el riesgo país se mantuvo cerca de los <b>800 puntos</b> (ID: 12, ID: 25). En el plano local, los depósitos privados en dólares superaron los <b>u$s45.000 millones</b> (ID: 38).<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Por otro lado, se destaca que el sector agropecuario guarda <b>u$s4.500 millones en soja</b>, un factor clave que podría modificar las reservas y la dinámica cambiaria del verano (ID: 14).<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto positivo porque el clima financiero internacional favorable y el fortalecimiento de los depósitos en moneda extranjera otorgan mayor solidez y liquidez al sistema económico local.
-                    </div>
+<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>Wall Street registró ganancias</b> en la previa navideña impulsada por una tregua comercial entre EE.UU. y China, mientras el MSCI Merval creció y el riesgo país se mantuvo cerca de los <b>800 puntos</b> (ID: 12, ID: 25). En el plano local, los depósitos privados en dólares superaron los <b>u$s45.000 millones</b> (ID: 38).<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Por otro lado, se destaca que el sector agropecuario guarda <b>u$s4.500 millones en soja</b>, un factor clave que podría modificar las reservas y la dinámica cambiaria del verano (ID: 14).<br><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto positivo porque el clima financiero internacional favorable y el fortalecimiento de los depósitos en moneda extranjera otorgan mayor solidez y liquidez al sistema económico local.
+                    </br></br></div>
 <div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
 <div class="flex flex-wrap gap-1.5">
 <span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#WALL RESERVES</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#DÓLARES</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#SOJA</span>
@@ -82,59 +164,31 @@
 <span class="text-[10px] font-bold bg-yellow-500/20 text-yellow-500 px-2 py-0.5 rounded border border-yellow-500/30 mt-2 inline-block">🗞️ Cubierto por 2 medios</span>
 </div>
 </article>
-<article class="tarjeta-noticia bg-[#0f172a]/60 backdrop-blur-xl border border-white/10 hover:border-[#00E5FF]/50 transition-all duration-300 shadow-[0_8px_30px_rgb(0,0,0,0.3)] rounded-xl p-6 flex flex-col border-t-4 border-t-gray-500 h-[380px] overflow-hidden relative" data-categoria="ECONOMÍA" data-impacto="2" data-url="https://tn.com.ar/economia/2026/12/24/tras-un-reclamo-del-gremio-el-banco-central-dio-asueto-para-el-31-de-diciembre-y-no-abriran-los-bancos/">
+<article class="tarjeta-noticia bg-[#0f172a]/60 backdrop-blur-xl border border-white/10 hover:border-[#00E5FF]/50 transition-all duration-300 shadow-[0_8px_30px_rgb(0,0,0,0.3)] rounded-xl p-6 flex flex-col border-t-4 border-t-emerald-500 h-[380px] overflow-hidden relative" data-categoria="ECONOMÍA" data-impacto="5" data-url="https://www.lanacion.com.ar/economia/los-depositos-en-dolares-subieron-en-mas-de-us2200-millones-en-poco-mas-de-un-mes-nid24122026/">
 <div class="flex justify-between items-start mb-3 shrink-0 select-none">
 <div class="flex flex-col gap-2 max-w-[70%]">
 <div class="flex flex-wrap gap-2 text-[11px] font-bold tracking-wide">
 <span class="bg-blue-900/40 text-blue-400 border border-blue-500/30 px-2 py-1 rounded-md whitespace-nowrap">ECONOMÍA</span>
-<span class="bg-[#1A1A1A]/80 text-gray-300 px-2 py-1 rounded-md border border-[#2A2A2A] whitespace-nowrap">⚪ NEUTRAL</span>
+<span class="bg-[#1A1A1A]/80 text-gray-300 px-2 py-1 rounded-md border border-[#2A2A2A] whitespace-nowrap">🟢 POSITIVO</span>
 </div>
-<span class="text-xs md:text-sm text-[#00E5FF] font-black font-mono tracking-wide uppercase break-words">IPROFESIONAL, TN, ÁMBITO</span>
+<span class="text-xs md:text-sm text-[#00E5FF] font-black font-mono tracking-wide uppercase break-words">ÁMBITO, LA NACION, IPROFESIONAL</span>
 </div>
 <div class="flex flex-col items-end gap-2 shrink-0 z-10">
-<button class="btn-guardar text-xl opacity-50 hover:opacity-100 hover:scale-110 transition-all cursor-pointer" data-url="https://tn.com.ar/economia/2026/12/24/tras-un-reclamo-del-gremio-el-banco-central-dio-asueto-para-el-31-de-diciembre-y-no-abriran-los-bancos/" title="Guardar noticia">🔖</button>
-<span class="tiempo-noticia text-gray-400 text-[10px] font-mono bg-[#1A1A1A]/80 border border-[#2A2A2A] px-2 py-1 rounded" data-timestamp="2026-12-24T14:29:16.396Z"></span>
+<button class="btn-guardar text-xl opacity-50 hover:opacity-100 hover:scale-110 transition-all cursor-pointer" data-url="https://www.lanacion.com.ar/economia/los-depositos-en-dolares-subieron-en-mas-de-us2200-millones-en-poco-mas-de-un-mes-nid24122026/" title="Guardar noticia">🔖</button>
+<span class="tiempo-noticia text-gray-400 text-[10px] font-mono bg-[#1A1A1A]/80 border border-[#2A2A2A] px-2 py-1 rounded" data-timestamp="2026-12-24T17:17:23.587Z"></span>
 <span class="badge-leida hidden text-[9px] font-bold bg-rose-500/20 text-rose-400 border border-rose-500/30 px-1.5 py-0.5 rounded tracking-widest uppercase">LEÍDA</span>
 </div>
 </div>
-<a class="ln-link block mb-2 shrink-0 overflow-hidden mt-1 z-0 cursor-pointer group" href="https://tn.com.ar/economia/2026/12/24/tras-un-reclamo-del-gremio-el-banco-central-dio-asueto-para-el-31-de-diciembre-y-no-abriran-los-bancos/" rel="noopener noreferrer" target="_blank">
-<h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">El BCRA dispone asueto bancario para el 31 de diciembre tras reclamo gremial y se preparan los pagos de fin de año al FMI</h2>
+<a class="ln-link block mb-2 shrink-0 overflow-hidden mt-1 z-0 cursor-pointer group" href="https://www.lanacion.com.ar/economia/los-depositos-en-dolares-subieron-en-mas-de-us2200-millones-en-poco-mas-de-un-mes-nid24122026/" rel="noopener noreferrer" target="_blank">
+<h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">Bancos centrales, reservas y proyecciones: los depósitos en dólares superan los USD 45.000 millones y se analiza el impacto en la economía real</h2>
 </a>
 <div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>Asueto bancario</b> el 31 de diciembre dispuesto por el BCRA tras pedido de La Bancaria.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>El Gobierno afronta un pago de más de <b>US$330 millones</b> al FMI en el cierre del año.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto neutral porque el asueto responde a cuestiones operativas estacionales de fin de año sin alterar los fundamentos monetarios.
+<span class="text-[#00E5FF] font-bold mr-2">▪</span>Los <b>depósitos en dólares</b> superan la barrera histórica de los <b>USD 45.000 millones</b>.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>El Gobierno apuesta a sectores clave como la <b>energía y la minería</b> para consolidar el motor económico de cara a 2027.<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto positivo porque el incremento de la liquidez en moneda extranjera y el dinamismo inversor en sectores estratégicos fortalecen la macroeconomía y reducen el riesgo sistémico local.
                     </div>
 <div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
 <div class="flex flex-wrap gap-1.5">
-<span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#FERIADO BANCARIO</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#FMI</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#CIERRE DE AÑO</span>
+<span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#DEPÓSITOS DÓLARES</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#INVERSIONES</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#ECONOMÍA REAL</span>
 </div>
 <span class="text-[10px] font-bold bg-yellow-500/20 text-yellow-500 px-2 py-0.5 rounded border border-yellow-500/30 mt-2 inline-block">🗞️ Cubierto por 3 medios</span>
-</div>
-</article>
-<article class="tarjeta-noticia bg-[#0f172a]/60 backdrop-blur-xl border border-white/10 hover:border-[#00E5FF]/50 transition-all duration-300 shadow-[0_8px_30px_rgb(0,0,0,0.3)] rounded-xl p-6 flex flex-col border-t-4 border-t-rose-500 h-[380px] overflow-hidden relative" data-categoria="ECONOMÍA" data-impacto="4" data-url="https://www.lanacion.com.ar/economia/cobraron-de-mas-y-el-estado-las-descubrio-24-empresas-de-colectivos-deberan-devolver-6096-millones-nid24122026/">
-<div class="flex justify-between items-start mb-3 shrink-0 select-none">
-<div class="flex flex-col gap-2 max-w-[70%]">
-<div class="flex flex-wrap gap-2 text-[11px] font-bold tracking-wide">
-<span class="bg-blue-900/40 text-blue-400 border border-blue-500/30 px-2 py-1 rounded-md whitespace-nowrap">ECONOMÍA</span>
-<span class="bg-[#1A1A1A]/80 text-gray-300 px-2 py-1 rounded-md border border-[#2A2A2A] whitespace-nowrap">🔴 NEGATIVO</span>
-</div>
-<span class="text-xs md:text-sm text-[#00E5FF] font-black font-mono tracking-wide uppercase break-words">LA NACION, IPROFESIONAL</span>
-</div>
-<div class="flex flex-col items-end gap-2 shrink-0 z-10">
-<button class="btn-guardar text-xl opacity-50 hover:opacity-100 hover:scale-110 transition-all cursor-pointer" data-url="https://www.lanacion.com.ar/economia/cobraron-de-mas-y-el-estado-las-descubrio-24-empresas-de-colectivos-deberan-devolver-6096-millones-nid24122026/" title="Guardar noticia">🔖</button>
-<span class="tiempo-noticia text-gray-400 text-[10px] font-mono bg-[#1A1A1A]/80 border border-[#2A2A2A] px-2 py-1 rounded" data-timestamp="2026-12-24T13:17:16.685Z"></span>
-<span class="badge-leida hidden text-[9px] font-bold bg-rose-500/20 text-rose-400 border border-rose-500/30 px-1.5 py-0.5 rounded tracking-widest uppercase">LEÍDA</span>
-</div>
-</div>
-<a class="ln-link block mb-2 shrink-0 overflow-hidden mt-1 z-0 cursor-pointer group" href="https://www.lanacion.com.ar/economia/cobraron-de-mas-y-el-estado-las-descubrio-24-empresas-de-colectivos-deberan-devolver-6096-millones-nid24122026/" rel="noopener noreferrer" target="_blank">
-<h2 class="text-lg font-bold text-gray-100 leading-tight group-hover:text-[#00E5FF] transition duration-200 line-clamp-3 break-words">La caída de la inversión general contrasta con los anuncios del RIGI y los subsidios a colectivos</h2>
-</a>
-<div class="text-gray-300 text-sm flex-grow overflow-y-auto no-scrollbar pr-1 mt-2 space-y-2 break-words select-text">
-<span class="text-[#00E5FF] font-bold mr-2">▪</span><b>Más de 20 empresas de colectivos</b> deberán devolver <b>$6096 millones</b> al Estado tras detectarse cobros excesivos en subsidios (ID: 3). En paralelo, un informe advierte que <b>la inversión general cayó casi un 15%</b> a pesar de registrarse un récord de anuncios bajo el régimen del RIGI por <b>u$s200.000 millones</b> (ID: 36).<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>A esto se suma la advertencia sobre el impacto potencial en el mercado de créditos hipotecarios tras la decisión de la Corte de dejar firmes fallos que ordenan recalcular cuotas UVA (ID: 26).<br/><span class="text-[#00E5FF] font-bold mr-2">▪</span>Impacto negativo porque refleja una contracción en la inversión real y distorsiones regulatorias que generan incertidumbre jurídica y financiera en el mercado local.
-                    </div>
-<div class="shrink-0 mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 select-none">
-<div class="flex flex-wrap gap-1.5">
-<span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#INVERSIÓN</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#SUBSIDIOS</span><span class="text-[10px] font-mono bg-gray-800/80 text-[#00E5FF] px-2 py-1 rounded border border-gray-700">#CRÉDITOS UVA</span>
-</div>
-<span class="text-[10px] font-bold bg-yellow-500/20 text-yellow-500 px-2 py-0.5 rounded border border-yellow-500/30 mt-2 inline-block">🗞️ Cubierto por 2 medios</span>
 </div>
 </article>
